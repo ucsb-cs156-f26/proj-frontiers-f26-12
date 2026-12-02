@@ -52,6 +52,7 @@ frontiers,edu.ucsb.cs156.frontiers.services,UpdateUserService,0,139,0,12,0,36,0,
 frontiers,edu.ucsb.cs156.frontiers.services,SystemInfoServiceImpl,0,58,0,6,0,16,0,7,0,4
 frontiers,edu.ucsb.cs156.frontiers.services,UserDataDTOService,0,81,0,2,0,16,0,5,0,4
 frontiers,edu.ucsb.cs156.frontiers.services,JwtService,0,162,0,4,0,40,0,7,0,5
+frontiers,edu.ucsb.cs156.frontiers.services,CourseStaffCsvImportService,0,29,0,2,0,11,0,2,0,1
 frontiers,edu.ucsb.cs156.frontiers.services,GithubTeamService.GithubTeamInfo,0,18,0,0,0,3,0,2,0,2
 frontiers,edu.ucsb.cs156.frontiers.services,CurrentUserService,0,10,0,2,0,2,0,3,0,2
 frontiers,edu.ucsb.cs156.frontiers.controllers,CoursesController.RosterStudentCoursesDTO,0,27,0,0,0,1,0,1,0,1
@@ -74,7 +75,7 @@ frontiers,edu.ucsb.cs156.frontiers.controllers,UsersController,0,8,0,0,0,2,0,2,0
 frontiers,edu.ucsb.cs156.frontiers.controllers,CATMEController.CATMEStudentRow,0,18,0,0,0,1,0,1,0,1
 frontiers,edu.ucsb.cs156.frontiers.controllers,WebhookController,0,436,0,54,0,102,0,30,0,3
 frontiers,edu.ucsb.cs156.frontiers.controllers,RosterStudentsController.PurgeDroppedResponse,0,12,0,0,0,1,0,1,0,1
-frontiers,edu.ucsb.cs156.frontiers.controllers,CourseStaffCSVController,0,179,0,14,0,41,0,12,0,5
+frontiers,edu.ucsb.cs156.frontiers.controllers,CourseStaffCSVController,0,314,0,32,0,62,0,22,0,6
 frontiers,edu.ucsb.cs156.frontiers.controllers,SlackController.SlackUserView,0,21,0,0,0,1,0,1,0,1
 frontiers,edu.ucsb.cs156.frontiers.controllers,CourseOptionsController,0,154,0,10,0,34,0,11,0,6
 frontiers,edu.ucsb.cs156.frontiers.controllers,CustomErrorController,0,129,0,14,0,29,0,10,0,3
@@ -143,6 +144,7 @@ frontiers,edu.ucsb.cs156.frontiers.models,CATMEStudentUpdate,0,18,0,0,0,1,0,1,0,
 frontiers,edu.ucsb.cs156.frontiers.models,JobLogTail,0,9,0,0,0,1,0,1,0,1
 frontiers,edu.ucsb.cs156.frontiers.models,CanvasStudent,0,10,0,2,0,3,0,2,0,1
 frontiers,edu.ucsb.cs156.frontiers.models,UpsertResponse,0,12,0,0,0,2,0,2,0,2
+frontiers,edu.ucsb.cs156.frontiers.models,CourseStaffCsvImportResult.RowError,0,12,0,0,0,1,0,1,0,1
 frontiers,edu.ucsb.cs156.frontiers.models,CATMEStudentAdd,0,15,0,0,0,1,0,1,0,1
 frontiers,edu.ucsb.cs156.frontiers.models,StudentInfo.Member,0,15,0,0,0,1,0,1,0,1
 frontiers,edu.ucsb.cs156.frontiers.models,SlackUser,0,61,0,18,0,6,0,15,0,6
@@ -155,6 +157,7 @@ frontiers,edu.ucsb.cs156.frontiers.models,CATMETeamAssignment,0,12,0,0,0,1,0,1,0
 frontiers,edu.ucsb.cs156.frontiers.models,RosterStudentDTO,0,78,0,2,0,16,0,3,0,2
 frontiers,edu.ucsb.cs156.frontiers.models,LoadResult,0,15,0,0,0,1,0,1,0,1
 frontiers,edu.ucsb.cs156.frontiers.models,AssignmentWithJob,0,9,0,0,0,1,0,1,0,1
+frontiers,edu.ucsb.cs156.frontiers.models,CourseStaffCsvImportResult,0,9,0,0,0,1,0,1,0,1
 frontiers,edu.ucsb.cs156.frontiers.models,StudentInfo,0,27,0,0,0,1,0,1,0,1
 frontiers,edu.ucsb.cs156.frontiers.models,CourseApiKeyView,0,73,0,4,0,16,0,4,0,2
 frontiers,edu.ucsb.cs156.frontiers.models,UserDataDTO,0,30,0,0,0,12,0,1,0,1
